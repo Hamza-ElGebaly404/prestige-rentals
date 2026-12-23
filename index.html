@@ -1,0 +1,60 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Home - Prestige Rentals</title>
+  <link rel="stylesheet" type="text/css" href="css/style.css" />
+</head>
+<body>
+  <!-- Header and navigation -->
+  <div class="site-header">
+    <a href="index.html" class="logo">Prestige Rentals</a>
+    <button id="menu-btn" type="button">&#9776;</button>
+    <div class="nav-links" id="nav-links">
+      <a href="index.html" class="active">Home</a>
+      <a href="cars.html">Cars</a>
+      <a href="yachts.html">Yachts</a>
+      <a href="booking.html">Book Now</a>
+      <a href="mybookings.html">My Bookings</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </div>
+
+  <!-- Hero section -->
+  <div class="hero">
+    <h1>Drive the dream. Sail the sea.</h1>
+    <p>Rent supercars and luxury yachts in minutes.</p>
+    <a href="booking.html" class="btn">Book now</a>
+  </div>
+
+  <!-- Why choose us -->
+  <div class="section">
+    <h2>Why choose us</h2>
+    <div class="grid">
+      <div class="card"><div class="info"><h3>Insured fleet</h3><p>Every car and yacht is fully insured.</p></div></div>
+      <div class="card"><div class="info"><h3>Delivery</h3><p>We bring the car to your hotel or airport.</p></div></div>
+      <div class="card"><div class="info"><h3>Clear prices</h3><p>See the full price before you book.</p></div></div>
+      <div class="card"><div class="info"><h3>24/7 support</h3><p>Our team answers any time.</p></div></div>
+    </div>
+  </div>
+
+  <!-- Featured items (loaded from the server as XML) -->
+  <div class="section">
+    <h2>Featured cars</h2>
+    <div class="grid" id="featured-cars"></div>
+  </div>
+  <div class="section">
+    <h2>Featured yachts</h2>
+    <div class="grid" id="featured-yachts"></div>
+  </div>
+
+  <!-- Footer -->
+  <div class="site-footer">
+    <p>&#169; 2026 Prestige Rentals. Luxury cars and yachts.</p>
+  </div>
+
+  <script type="text/javascript" src="js/common.js"></script>
+  <script type="text/javascript" src="js/fleet.js"></script>
+</body>
+</html>

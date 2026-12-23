@@ -1,0 +1,9 @@
+# SQLite database is created automatically on first run
+data/*.db
+data/*.db-journal
+data/*.sqlite
+data/*.sqlite3
+
+# OS junk
+.DS_Store
+Thumbs.db
